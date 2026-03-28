@@ -1,0 +1,79 @@
+{% extends "common.html" %}
+{% load static %}
+{% block content %}
+
+<!-- Hero Section -->
+<section class="hero">
+<div class="container">
+<h1 class="display-5">Blog Posts</h1>
+<p class="lead">Explore our latest articles and insights.</p>
+</div>
+</section>
+
+<!-- Blog Posts Section -->
+<section class="py-5">
+<div class="container">
+
+<div class="row">
+
+<!-- Post 1 -->
+<div class="col-md-4 mb-4">
+<div class="card post-card">
+<img src="https://via.placeholder.com/400x250" class="card-img-top">
+<div class="card-body">
+<h5 class="card-title">How to Start a Blog</h5>
+<p class="card-text">Learn the basics of starting your own blog from scratch.</p>
+<a href="#" class="btn btn-outline-primary">Read More</a>
+</div>
+<div class="card-footer text-muted">
+Posted on March 2026
+</div>
+</div>
+</div>
+
+<!-- Post 2 -->
+<div class="col-md-4 mb-4">
+<div class="card post-card">
+<img src="https://via.placeholder.com/400x250" class="card-img-top">
+<div class="card-body">
+<h5 class="card-title">Django for Beginners</h5>
+<p class="card-text">A beginner-friendly guide to building web apps with Django.</p>
+<a href="#" class="btn btn-outline-primary">Read More</a>
+</div>
+<div class="card-footer text-muted">
+Posted on March 2026
+</div>
+</div>
+</div>
+
+<!-- Post 3 -->
+<div class="col-md-4 mb-4">
+<div class="card post-card">
+<img src="https://via.placeholder.com/400x250" class="card-img-top">
+<div class="card-body">
+<h5 class="card-title">Bootstrap 5 Tips</h5>
+<p class="card-text">Improve your UI designs with these Bootstrap tips.</p>
+<a href="#" class="btn btn-outline-primary">Read More</a>
+</div>
+<div class="card-footer text-muted">
+Posted on March 2026
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- Pagination -->
+<nav class="mt-4">
+<ul class="pagination justify-content-center">
+<li class="page-item disabled"><a class="page-link">Previous</a></li>
+<li class="page-item active"><a class="page-link">1</a></li>
+<li class="page-item"><a class="page-link" href="#">2</a></li>
+<li class="page-item"><a class="page-link" href="#">3</a></li>
+<li class="page-item"><a class="page-link" href="#">Next</a></li>
+</ul>
+</nav>
+
+</div>
+</section>
+{% endblock content %}
